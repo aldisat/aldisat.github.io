@@ -4,9 +4,6 @@
 <img height="120" alt="CREST-CPSA-badge-removebg-preview" src="https://github.com/user-attachments/assets/02532f1b-be7e-4d1a-922d-6e1d342237e7" />
 
 
-
-
-
 ## 🙌 Apreciation
 <img src="https://github.com/user-attachments/assets/27efdb69-34b8-49a1-b1f8-a5ccbc7a13d1" width=400>
 
@@ -20,3 +17,8 @@
 > Conducting penetration testing on web applications, APIs, Android, iOS, and network infrastructure to identify security vulnerabilities. Performing security assessments, exploit development, and detailed reporting to help clients enhance their cybersecurity posture.
 - **MII, Security Operation Center (2019 - 2021)**
 > Monitored and analyzed security incidents for SOC project using Microsoft Sentinel SIEM. Investigated threats, performed incident response, and implemented security measures to strengthen the organization’s defense against cyberattacks.
+
+
+## 🙇‍♂️ OSCP Flow
+<img width="15116" height="16148" alt="ALDI SATRIA LULUS OSCP EXAM DENGAN SATU KALI COBA" src="https://github.com/user-attachments/assets/19020b84-6974-46c8-a510-3036f3fccc63" />
+
