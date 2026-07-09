@@ -20,5 +20,7 @@
 
 
 ## 🙇‍♂️ OSCP Flow
-<img width="400" alt="ALDI SATRIA LULUS OSCP EXAM DENGAN SATU KALI COBA" src="https://github.com/user-attachments/assets/19020b84-6974-46c8-a510-3036f3fccc63" />
+<img width="400" alt="ALDI SATRIA LULUS OSCP EXAM DENGAN SATU KALI COBA" src="https://github.com/user-attachments/assets/6463028e-fa3c-4161-93dd-d91d401c92bb" />
+
+
 
